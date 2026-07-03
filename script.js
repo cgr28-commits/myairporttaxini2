@@ -1,0 +1,1 @@
+const quoteForm=document.getElementById('quoteForm');const quoteResult=document.getElementById('quoteResult');quoteForm.addEventListener('submit',e=>{e.preventDefault();const airport=document.getElementById('airport').value;let from=airport==='city'?25:45;quoteResult.innerHTML=`Estimated fares from <strong>£${from}</strong>. Final price confirmed when booking.`;});
